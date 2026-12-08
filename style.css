@@ -3,7 +3,7 @@
 
 /* global variable for the blue color  */
 .root{
-    --main-blue: #3a6cf4
+    --main-blue: red
 }
 
 * {
